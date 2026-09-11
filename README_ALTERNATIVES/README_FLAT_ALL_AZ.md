@@ -1,12 +1,14 @@
+<!-- ARCHIVAL SNAPSHOT of the pre-relaunch awesome-claude-code README (legacy commit 29755104e1f1). Images pinned to the frozen legacy tree (raw.github); non-stored sibling links point at the legacy repo. Keep the legacy branch/tag so these resolve. -->
+
 <!-- GENERATED FILE: do not edit directly -->
 <!--lint disable remark-lint:awesome-badge-->
 
 <h3 align="center">Pick Your Style:</h3>
 <p align="center">
-<a href="../"><img src="../assets/badge-style-awesome.svg" alt="Awesome" height="28"></a>
-<a href="README_EXTRA.md"><img src="../assets/badge-style-extra.svg" alt="Extra" height="28"></a>
-<a href="README_CLASSIC.md"><img src="../assets/badge-style-classic.svg" alt="Classic" height="28"></a>
-<a href="README_FLAT_ALL_AZ.md"><img src="../assets/badge-style-flat.svg" alt="Flat" height="28" style="border: 2px solid #71717a; border-radius: 4px;"></a>
+<a href="README_AWESOME.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-awesome.svg" alt="Awesome" height="28"></a>
+<a href="README_EXTRA.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-extra.svg" alt="Extra" height="28"></a>
+<a href="README_CLASSIC.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-classic.svg" alt="Classic" height="28"></a>
+<a href="README_FLAT_ALL_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-flat.svg" alt="Flat" height="28" style="border: 2px solid #71717a; border-radius: 4px;"></a>
 </p>
 
 # Awesome Claude Code (Flat)
@@ -20,24 +22,24 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 ## Sort By:
 
 <p align="center">
-  <a href="README_FLAT_ALL_AZ.md"><img src="../assets/badge-sort-az.svg" alt="A - Z" height="48" style="border: 3px solid #6366f1; border-radius: 6px;"></a>
-  <a href="README_FLAT_ALL_UPDATED.md"><img src="../assets/badge-sort-updated.svg" alt="UPDATED" height="48"></a>
-  <a href="README_FLAT_ALL_CREATED.md"><img src="../assets/badge-sort-created.svg" alt="CREATED" height="48"></a>
-  <a href="README_FLAT_ALL_RELEASES.md"><img src="../assets/badge-sort-releases.svg" alt="RELEASES" height="48"></a>
+  <a href="README_FLAT_ALL_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-sort-az.svg" alt="A - Z" height="48" style="border: 3px solid #6366f1; border-radius: 6px;"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_ALL_UPDATED.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-sort-updated.svg" alt="UPDATED" height="48"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_ALL_CREATED.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-sort-created.svg" alt="CREATED" height="48"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_ALL_RELEASES.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-sort-releases.svg" alt="RELEASES" height="48"></a>
 </p>
 <p align="center"><strong>Category:</strong></p>
 <p align="center">
-  <a href="README_FLAT_ALL_AZ.md"><img src="../assets/badge-cat-all.svg" alt="All" height="28" style="border: 2px solid #71717a; border-radius: 4px;"></a>
-  <a href="README_FLAT_TOOLING_AZ.md"><img src="../assets/badge-cat-tooling.svg" alt="Tooling" height="28"></a>
-  <a href="README_FLAT_COMMANDS_AZ.md"><img src="../assets/badge-cat-commands.svg" alt="Commands" height="28"></a>
-  <a href="README_FLAT_CLAUDE-MD_AZ.md"><img src="../assets/badge-cat-claude-md.svg" alt="CLAUDE.md" height="28"></a>
-  <a href="README_FLAT_WORKFLOWS_AZ.md"><img src="../assets/badge-cat-workflows.svg" alt="Workflows" height="28"></a>
-  <a href="README_FLAT_HOOKS_AZ.md"><img src="../assets/badge-cat-hooks.svg" alt="Hooks" height="28"></a>
-  <a href="README_FLAT_SKILLS_AZ.md"><img src="../assets/badge-cat-skills.svg" alt="Skills" height="28"></a>
-  <a href="README_FLAT_STYLES_AZ.md"><img src="../assets/badge-cat-styles.svg" alt="Styles" height="28"></a>
-  <a href="README_FLAT_STATUSLINE_AZ.md"><img src="../assets/badge-cat-statusline.svg" alt="Status" height="28"></a>
-  <a href="README_FLAT_DOCS_AZ.md"><img src="../assets/badge-cat-docs.svg" alt="Docs" height="28"></a>
-  <a href="README_FLAT_CLIENTS_AZ.md"><img src="../assets/badge-cat-clients.svg" alt="Clients" height="28"></a>
+  <a href="README_FLAT_ALL_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-all.svg" alt="All" height="28" style="border: 2px solid #71717a; border-radius: 4px;"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_TOOLING_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-tooling.svg" alt="Tooling" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_COMMANDS_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-commands.svg" alt="Commands" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_CLAUDE-MD_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-claude-md.svg" alt="CLAUDE.md" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_WORKFLOWS_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-workflows.svg" alt="Workflows" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_HOOKS_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-hooks.svg" alt="Hooks" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_SKILLS_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-skills.svg" alt="Skills" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_STYLES_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-styles.svg" alt="Styles" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_STATUSLINE_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-statusline.svg" alt="Status" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_DOCS_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-docs.svg" alt="Docs" height="28"></a>
+  <a href="https://github.com/hesreallyhim/awesome-claude-code/blob/29755104e1f15404f99db9e5f381e23960efc4a0/README_ALTERNATIVES/README_FLAT_CLIENTS_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-cat-clients.svg" alt="Clients" height="28"></a>
 </p>
 <p align="center"><em>Currently viewing: **All** sorted alphabetically by name</em></p>
 
@@ -716,6 +718,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 <td colspan="4"><img src="https://img.shields.io/github/stars/sirmalloc/ccstatusline?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/sirmalloc/ccstatusline?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/sirmalloc/ccstatusline?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/sirmalloc/ccstatusline?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/sirmalloc/ccstatusline?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/sirmalloc/ccstatusline?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/sirmalloc/ccstatusline?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/sirmalloc/ccstatusline?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/sirmalloc/ccstatusline?style=flat-square" alt="license"></td>
 </tr>
 <tr>
+<td><a href="https://github.com/lis186/ccxray"><b>ccxray</b></a><br>by <a href="https://github.com/lis186">lis186</a></td>
+<td>Tooling</td>
+<td>Usage Monitors</td>
+<td>A transparent HTTP proxy and real-time dashboard that sits between Claude Code and the Anthropic API. Captures every request and response without configuration, presenting them in a Miller-column interface with session grouping, token/cost tracking, and context-window visualization.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/lis186/ccxray?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/lis186/ccxray?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/lis186/ccxray?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/lis186/ccxray?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/lis186/ccxray?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/lis186/ccxray?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/lis186/ccxray?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/lis186/ccxray?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/lis186/ccxray?style=flat-square" alt="license"></td>
+</tr>
+<tr>
 <td><a href="https://github.com/opactorai/Claudable"><b>Claudable</b></a><br>by <a href="https://www.linkedin.com/in/seongil-park/">Ethan Park</a></td>
 <td>Alternative Clients</td>
 <td>General</td>
@@ -723,6 +734,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 </tr>
 <tr>
 <td colspan="4"><img src="https://img.shields.io/github/stars/opactorai/Claudable?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/opactorai/Claudable?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/opactorai/Claudable?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/opactorai/Claudable?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/opactorai/Claudable?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/opactorai/Claudable?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/opactorai/Claudable?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/opactorai/Claudable?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/opactorai/Claudable?style=flat-square" alt="license"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/panaversity/claude-code-agent-teams-exercises"><b>Claude Code Agent Teams: Exercises</b></a><br>by <a href="https://github.com/panaversity">Panaversity</a></td>
+<td>Workflows & Knowledge Guides</td>
+<td>Teams</td>
+<td>Practical exercises for Claude Code Agent Teams - 6 exercises + 2 capstones covering team creation, task coordination, quality hooks, and parallel code review - good learning resource.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/panaversity/claude-code-agent-teams-exercises?style=flat-square" alt="license"></td>
 </tr>
 <tr>
 <td><a href="https://github.com/undeadlist/claude-code-agents"><b>Claude Code Agents</b></a><br>by <a href="https://github.com/undeadlist">Paul - UndeadList</a></td>
@@ -899,6 +919,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 <td colspan="4"><img src="https://img.shields.io/github/stars/claude-did-this/claude-hub?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/claude-did-this/claude-hub?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/claude-did-this/claude-hub?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/claude-did-this/claude-hub?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/claude-did-this/claude-hub?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/claude-did-this/claude-hub?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/claude-did-this/claude-hub?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/claude-did-this/claude-hub?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/claude-did-this/claude-hub?style=flat-square" alt="license"></td>
 </tr>
 <tr>
+<td><a href="https://github.com/jarrodwatts/claude-hud"><b>Claude HUD</b></a><br>by <a href="https://github.com/jarrodwatts">Jarrod Watts</a></td>
+<td>Status Lines</td>
+<td>General</td>
+<td>A really stacked status line that exposes just about everything you might need - context usage, tools, agents, todos, etc. Highly configurable and actively maintained at the time of writing - code quality is strong.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/jarrodwatts/claude-hud?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/jarrodwatts/claude-hud?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/jarrodwatts/claude-hud?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/jarrodwatts/claude-hud?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/jarrodwatts/claude-hud?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/jarrodwatts/claude-hud?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/jarrodwatts/claude-hud?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/jarrodwatts/claude-hud?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/jarrodwatts/claude-hud?style=flat-square" alt="license"></td>
+</tr>
+<tr>
 <td><a href="https://github.com/dreamiurg/claude-mountaineering-skills"><b>Claude Mountaineering Skills</b></a><br>by <a href="https://github.com/dreamiurg">Dmytro Gaivoronsky</a></td>
 <td>Agent Skills</td>
 <td>General</td>
@@ -1061,6 +1090,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 <td colspan="4"><img src="https://img.shields.io/github/stars/johnlindquist/claude-hooks?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/johnlindquist/claude-hooks?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/johnlindquist/claude-hooks?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/johnlindquist/claude-hooks?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/johnlindquist/claude-hooks?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/johnlindquist/claude-hooks?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/johnlindquist/claude-hooks?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/johnlindquist/claude-hooks?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/johnlindquist/claude-hooks?style=flat-square" alt="license"></td>
 </tr>
 <tr>
+<td><a href="https://github.com/Astro-Han/claude-pace"><b>claude-pace</b></a><br>by <a href="https://github.com/Astro-Han">Astro-Han</a></td>
+<td>Status Lines</td>
+<td>General</td>
+<td>A lightweight Bash + jq statusline for Claude Code that displays rate limit pace delta (burn rate vs. time remaining), 5h/7d usage percentage, context window usage, git branch and diff stats. Compares current consumption rate against time remaining in each rate limit window to indicate whether quota is being used faster or slower than the window allows. Single file with no external dependencies beyond jq.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/Astro-Han/claude-pace?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/Astro-Han/claude-pace?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/Astro-Han/claude-pace?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/Astro-Han/claude-pace?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/Astro-Han/claude-pace?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/Astro-Han/claude-pace?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/Astro-Han/claude-pace?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/Astro-Han/claude-pace?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/Astro-Han/claude-pace?style=flat-square" alt="license"></td>
+</tr>
+<tr>
 <td><a href="https://github.com/Owloops/claude-powerline"><b>claude-powerline</b></a><br>by <a href="https://github.com/Owloops">Owloops</a></td>
 <td>Status Lines</td>
 <td>General</td>
@@ -1160,6 +1198,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 <td colspan="4"><img src="https://img.shields.io/github/stars/JSONbored/claudepro-directory?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/JSONbored/claudepro-directory?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/JSONbored/claudepro-directory?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/JSONbored/claudepro-directory?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/JSONbored/claudepro-directory?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/JSONbored/claudepro-directory?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/JSONbored/claudepro-directory?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/JSONbored/claudepro-directory?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/JSONbored/claudepro-directory?style=flat-square" alt="license"></td>
 </tr>
 <tr>
+<td><a href="https://github.com/rullerzhou-afk/clawd-on-desk"><b>Clawd on Desk</b></a><br>by <a href="https://github.com/rullerzhou-afk">Ruller_Lulu</a></td>
+<td>Tooling</td>
+<td>IDE Integrations</td>
+<td>A desktop pet that reacts to your Claude Code sessions in real-time — thinking, typing, juggling, sleeping, and more. Yep. It's undeniably endearing. And at the end of the day, isn't that what Claude Code is all about?</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/rullerzhou-afk/clawd-on-desk?style=flat-square" alt="license"></td>
+</tr>
+<tr>
 <td><a href="https://github.com/zarazhangrui/codebase-to-course"><b>Codebase to Course</b></a><br>by <a href="https://github.com/zarazhangrui">Zara Zhang</a></td>
 <td>Agent Skills</td>
 <td>General</td>
@@ -1176,6 +1223,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 </tr>
 <tr>
 <td colspan="4"><img src="https://img.shields.io/github/stars/skills-directory/skill-codex?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/skills-directory/skill-codex?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/skills-directory/skill-codex?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/skills-directory/skill-codex?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/skills-directory/skill-codex?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/skills-directory/skill-codex?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/skills-directory/skill-codex?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/skills-directory/skill-codex?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/skills-directory/skill-codex?style=flat-square" alt="license"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/CommE2E/comm/blob/master/AGENTS.md"><b>Comm</b></a><br>by <a href="https://github.com/CommE2E">CommE2E</a></td>
+<td>CLAUDE.md Files</td>
+<td>Domain-Specific</td>
+<td>Serves as a development reference for E2E-encrypted messaging applications with code organization architecture, security implementation details, and testing procedures.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/CommE2E/comm?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/CommE2E/comm?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/CommE2E/comm?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/CommE2E/comm?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/CommE2E/comm?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/CommE2E/comm?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/CommE2E/comm?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/CommE2E/comm?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/CommE2E/comm?style=flat-square" alt="license"></td>
 </tr>
 <tr>
 <td><a href="https://github.com/EveryInc/compound-engineering-plugin"><b>Compound Engineering Plugin</b></a><br>by <a href="https://github.com/EveryInc">EveryInc</a></td>
@@ -1277,6 +1333,12 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 <td colspan="4"><img src="https://img.shields.io/github/stars/hesreallyhim/awesome-claude-code?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/hesreallyhim/awesome-claude-code?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/hesreallyhim/awesome-claude-code?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/hesreallyhim/awesome-claude-code?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/hesreallyhim/awesome-claude-code?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/hesreallyhim/awesome-claude-code?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/hesreallyhim/awesome-claude-code?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/hesreallyhim/awesome-claude-code?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/hesreallyhim/awesome-claude-code?style=flat-square" alt="license"></td>
 </tr>
 <tr>
+<td><a href="https://aipatternbook.com"><b>Encyclopedia of Agentic Coding Patterns</b></a><br>by <a href="https://github.com/wolfmcnally">Wolf McNally</a></td>
+<td>Workflows & Knowledge Guides</td>
+<td>General</td>
+<td>A freely available reference covering 190+ patterns for AI-assisted software development (and actually a whole bunch of related technical topics) from foundational concepts through agentic construction patterns, governance, testing, and socio-technical systems. Each entry follows a consistent pattern-language format with Context, Problem, Forces, Solution, Consequences, and Related Patterns. Opinionated and erudiate, which is actually good for an "encyclopedia" in some ways.</td>
+</tr>
+<tr>
 <td><a href="https://github.com/affaan-m/everything-claude-code"><b>Everything Claude Code</b></a><br>by <a href="https://github.com/affaan-m/">Affaan Mustafa</a></td>
 <td>Agent Skills</td>
 <td>General</td>
@@ -1329,6 +1391,15 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 </tr>
 <tr>
 <td colspan="4"><img src="https://img.shields.io/github/stars/slopus/happy?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/slopus/happy?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/slopus/happy?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/slopus/happy?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/slopus/happy?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/slopus/happy?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/slopus/happy?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/slopus/happy?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/slopus/happy?style=flat-square" alt="license"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/revfactory/harness"><b>Harness</b></a><br>by <a href="https://github.com/revfactory">revfactory</a></td>
+<td>Workflows & Knowledge Guides</td>
+<td>Teams</td>
+<td>A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use. Resources are in Korean but can produce high-quality English-language output.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/revfactory/harness?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/revfactory/harness?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/revfactory/harness?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/revfactory/harness?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/revfactory/harness?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/revfactory/harness?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/revfactory/harness?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/revfactory/harness?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/revfactory/harness?style=flat-square" alt="license"></td>
 </tr>
 <tr>
 <td><a href="https://github.com/hashintel/hash/blob/main/CLAUDE.md"><b>HASH</b></a><br>by <a href="https://github.com/hashintel">hashintel</a></td>
@@ -1800,6 +1871,6 @@ A flat list view of all resources. Category: **All** | Sorted: alphabetically by
 
 ---
 
-**Total Resources:** 195
+**Total Resources:** 203
 
-**Last Generated:** 2026-03-30
+**Last Generated:** 2026-04-21

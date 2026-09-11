@@ -1,12 +1,14 @@
+<!-- ARCHIVAL SNAPSHOT of the pre-relaunch awesome-claude-code README (legacy commit 29755104e1f1). Images pinned to the frozen legacy tree (raw.github); non-stored sibling links point at the legacy repo. Keep the legacy branch/tag so these resolve. -->
+
 <!-- GENERATED FILE: do not edit directly -->
 <!--lint disable remark-lint:awesome-badge-->
 
 <h3 align="center">Pick Your Style:</h3>
 <p align="center">
-<a href="../"><img src="../assets/badge-style-awesome.svg" alt="Awesome" height="28"></a>
-<a href="README_EXTRA.md"><img src="../assets/badge-style-extra.svg" alt="Extra" height="28"></a>
-<a href="README_CLASSIC.md"><img src="../assets/badge-style-classic.svg" alt="Classic" height="28" style="border: 2px solid #c9a227; border-radius: 4px;"></a>
-<a href="README_FLAT_ALL_AZ.md"><img src="../assets/badge-style-flat.svg" alt="Flat" height="28"></a>
+<a href="README_AWESOME.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-awesome.svg" alt="Awesome" height="28"></a>
+<a href="README_EXTRA.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-extra.svg" alt="Extra" height="28"></a>
+<a href="README_CLASSIC.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-classic.svg" alt="Classic" height="28" style="border: 2px solid #c9a227; border-radius: 4px;"></a>
+<a href="README_FLAT_ALL_AZ.md"><img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/badge-style-flat.svg" alt="Flat" height="28"></a>
 </p>
 
 <!-- Responsive Logo with Theme Support -->
@@ -14,8 +16,8 @@
 
   <!-- Same ASCII art for all screen sizes, just scales down on mobile -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/logo-dark.svg">
-    <img src="../assets/logo-light.svg" alt="Awesome Claude Code" width="100%" style="max-width: 900px;">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/logo-light.svg" alt="Awesome Claude Code" width="100%" style="max-width: 900px;">
   </picture>
 
 </div>
@@ -27,7 +29,7 @@
 
 <!--lint enable remark-lint:awesome-badge-->
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![FREEDOM FUNDER](../assets/freedom-funder-badge.svg)](https://bailproject.org)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![FREEDOM FUNDER](https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/29755104e1f15404f99db9e5f381e23960efc4a0/assets/freedom-funder-badge.svg)](https://bailproject.org)
 
 # Awesome Claude Code
 
@@ -46,46 +48,35 @@ Claude Code is a cutting-edge CLI-based coding assistant and agent released by [
 ## Latest Additions ✨ [🔝](#awesome-claude-code)
 
 
-[`claude-devtools`](https://github.com/matt1398/claude-devtools) &nbsp; by &nbsp; [matt1398](https://github.com/matt1398)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
-A well-designed desktop app that provides detailed observability into your Claude Code sessions by analyzing the session logs. Provides turn-based context data across numerous categories, compaction visualization, subagent execution trees, and custom notification triggers. Easy to install, and nice visual design.
+[`Claude HUD`](https://github.com/jarrodwatts/claude-hud) &nbsp; by &nbsp; [Jarrod Watts](https://github.com/jarrodwatts)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A really stacked status line that exposes just about everything you might need - context usage, tools, agents, todos, etc. Highly configurable and actively maintained at the time of writing - code quality is strong.
 
 <details>
 <summary>📊 GitHub Stats</summary>
 
-![GitHub Stats for claude-devtools](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-devtools&username=matt1398&all_stats=true&stats_only=true)
+![GitHub Stats for claude-hud](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-hud&username=jarrodwatts&all_stats=true&stats_only=true)
 
 </details>
 <br>
 
-[`agnix`](https://github.com/agent-sh/agnix) &nbsp; by &nbsp; [agent-sh](https://github.com/agent-sh)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;Apache-2.0  
-A comprehensive linter for Claude Code agent files. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP, and more. Plugin for all major IDEs included, with auto-fixes.
+[`claude-pace`](https://github.com/Astro-Han/claude-pace) &nbsp; by &nbsp; [Astro-Han](https://github.com/Astro-Han)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A lightweight Bash + jq statusline for Claude Code that displays rate limit pace delta (burn rate vs. time remaining), 5h/7d usage percentage, context window usage, git branch and diff stats. Compares current consumption rate against time remaining in each rate limit window to indicate whether quota is being used faster or slower than the window allows. Single file with no external dependencies beyond jq.
 
 <details>
 <summary>📊 GitHub Stats</summary>
 
-![GitHub Stats for agnix](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=agnix&username=agent-sh&all_stats=true&stats_only=true)
+![GitHub Stats for claude-pace](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-pace&username=Astro-Han&all_stats=true&stats_only=true)
 
 </details>
 <br>
 
-[`Codebase to Course`](https://github.com/zarazhangrui/codebase-to-course) &nbsp; by &nbsp; [Zara Zhang](https://github.com/zarazhangrui)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;No License / Not Specified  
-A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.
+[`Clawd on Desk`](https://github.com/rullerzhou-afk/clawd-on-desk) &nbsp; by &nbsp; [Ruller_Lulu](https://github.com/rullerzhou-afk)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A desktop pet that reacts to your Claude Code sessions in real-time — thinking, typing, juggling, sleeping, and more. Yep. It's undeniably endearing. And at the end of the day, isn't that what Claude Code is all about?
 
 <details>
 <summary>📊 GitHub Stats</summary>
 
-![GitHub Stats for codebase-to-course](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=codebase-to-course&username=zarazhangrui&all_stats=true&stats_only=true)
-
-</details>
-<br>
-
-[`Ruflo`](https://github.com/ruvnet/ruflo) &nbsp; by &nbsp; [rUv](https://github.com/ruvnet)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
-An orchestration platform for deploying and coordinating multi-agent swarms. If I tried to go into detail it would probably crash my browser. An impressive feat of engineering that tries to cover everything and actually does a good job. Self-learning, autonomous multi-agent swarms, vector-based multi-layered memory, systematic planning, security guardrails, and so on. It's a growing project, and YMMV, but even just studying the patterns is immensely valuable, and it's clearly well-engineered.
-
-<details>
-<summary>📊 GitHub Stats</summary>
-
-![GitHub Stats for ruflo](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=ruflo&username=ruvnet&all_stats=true&stats_only=true)
+![GitHub Stats for clawd-on-desk](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=clawd-on-desk&username=rullerzhou-afk&all_stats=true&stats_only=true)
 
 </details>
 <br>
@@ -107,6 +98,7 @@ An orchestration platform for deploying and coordinating multi-agent swarms. If 
   <summary><a href="#workflows--knowledge-guides--">Workflows & Knowledge Guides</a></summary>
 
   - [General](#general--1)
+  - [Teams](#teams-)
   - [Ralph Wiggum](#ralph-wiggum-)
 
   </details>
@@ -262,7 +254,7 @@ Claude Code skill that automates mountain route research for North American peak
 </details>
 <br>
 
-[`Codebase to Course`](https://github.com/zarazhangrui/codebase-to-course) &nbsp; by &nbsp; [Zara Zhang](https://github.com/zarazhangrui)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;No License / Not Specified  
+[`Codebase to Course`](https://github.com/zarazhangrui/codebase-to-course) &nbsp; by &nbsp; [Zara Zhang](https://github.com/zarazhangrui)    
 A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.
 
 <details>
@@ -564,6 +556,9 @@ A tailored workflow for enabling automated UI/UX design review, including specia
 </details>
 <br>
 
+[`Encyclopedia of Agentic Coding Patterns`](https://aipatternbook.com) &nbsp; by &nbsp; [Wolf McNally](https://github.com/wolfmcnally)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;&copy;  
+A freely available reference covering 190+ patterns for AI-assisted software development (and actually a whole bunch of related technical topics) from foundational concepts through agentic construction patterns, governance, testing, and socio-technical systems. Each entry follows a consistent pattern-language format with Context, Problem, Forces, Solution, Consequences, and Related Patterns. Opinionated and erudiate, which is actually good for an "encyclopedia" in some ways.
+
 [`Laravel TALL Stack AI Development Starter Kit`](https://github.com/tott/laravel-tall-claude-ai-configs) &nbsp; by &nbsp; [tott](https://github.com/tott)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
 Transform your Laravel TALL (Tailwind, AlpineJS, Laravel, Livewire) stack development with comprehensive Claude Code configurations that provide intelligent assistance, systematic workflows, and domain expert consultation.
 
@@ -662,6 +657,33 @@ A broader project management workflow for Claude Code that encompasses not just 
 <summary>📊 GitHub Stats</summary>
 
 ![GitHub Stats for claude-simone](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-simone&username=Helmi&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
+</details>
+
+<details open>
+<summary><h3>Teams <a href="#awesome-claude-code">🔝</a></h3></summary>
+
+[`Claude Code Agent Teams: Exercises`](https://github.com/panaversity/claude-code-agent-teams-exercises) &nbsp; by &nbsp; [Panaversity](https://github.com/panaversity)    
+Practical exercises for Claude Code Agent Teams - 6 exercises + 2 capstones covering team creation, task coordination, quality hooks, and parallel code review - good learning resource.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for claude-code-agent-teams-exercises](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-code-agent-teams-exercises&username=panaversity&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
+[`Harness`](https://github.com/revfactory/harness) &nbsp; by &nbsp; [revfactory](https://github.com/revfactory)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;Apache-2.0  
+A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use. Resources are in Korean but can produce high-quality English-language output.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for harness](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=harness&username=revfactory&all_stats=true&stats_only=true)
 
 </details>
 <br>
@@ -871,7 +893,7 @@ A well-designed desktop app that provides detailed observability into your Claud
 </details>
 <br>
 
-[`claude-toolbox`](https://github.com/serpro69/claude-toolbox) &nbsp; by &nbsp; [serpro69](https://github.com/serpro69)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+[`claude-toolbox`](https://github.com/serpro69/claude-toolbox) &nbsp; by &nbsp; [serpro69](https://github.com/serpro69)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;NOASSERTION  
 This is a starter template repository designed to provide a complete development environment for Claude-Code with pre-configured MCP servers and tools for AI-powered development workflows. The repository is intentionally minimal, containing only configuration templates for three primary systems: Claude Code, Serena, and Task Master.
 
 <details>
@@ -1066,6 +1088,17 @@ A VSCode extension that brings Claude Code directly into your editor with intera
 </details>
 <br>
 
+[`Clawd on Desk`](https://github.com/rullerzhou-afk/clawd-on-desk) &nbsp; by &nbsp; [Ruller_Lulu](https://github.com/rullerzhou-afk)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A desktop pet that reacts to your Claude Code sessions in real-time — thinking, typing, juggling, sleeping, and more. Yep. It's undeniably endearing. And at the end of the day, isn't that what Claude Code is all about?
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for clawd-on-desk](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=clawd-on-desk&username=rullerzhou-afk&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
 </details>
 
 <details open>
@@ -1100,6 +1133,17 @@ A well-maintained and feature-enhanced fork of the glorious `ccflare` usage dash
 <summary>📊 GitHub Stats</summary>
 
 ![GitHub Stats for better-ccflare](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=better-ccflare&username=tombii&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
+[`ccxray`](https://github.com/lis186/ccxray) &nbsp; by &nbsp; [lis186](https://github.com/lis186)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A transparent HTTP proxy and real-time dashboard that sits between Claude Code and the Anthropic API. Captures every request and response without configuration, presenting them in a Miller-column interface with session grouping, token/cost tracking, and context-window visualization.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for ccxray](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=ccxray&username=lis186&all_stats=true&stats_only=true)
 
 </details>
 <br>
@@ -1336,6 +1380,17 @@ A highly customizable status line formatter for Claude Code CLI that displays mo
 </details>
 <br>
 
+[`Claude HUD`](https://github.com/jarrodwatts/claude-hud) &nbsp; by &nbsp; [Jarrod Watts](https://github.com/jarrodwatts)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A really stacked status line that exposes just about everything you might need - context usage, tools, agents, todos, etc. Highly configurable and actively maintained at the time of writing - code quality is strong.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for claude-hud](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-hud&username=jarrodwatts&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
 [`claude-code-statusline`](https://github.com/rz1989s/claude-code-statusline) &nbsp; by &nbsp; [rz1989s](https://github.com/rz1989s)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
 Enhanced 4-line statusline for Claude Code with themes, cost tracking, and MCP server monitoring
 
@@ -1343,6 +1398,17 @@ Enhanced 4-line statusline for Claude Code with themes, cost tracking, and MCP s
 <summary>📊 GitHub Stats</summary>
 
 ![GitHub Stats for claude-code-statusline](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-code-statusline&username=rz1989s&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
+[`claude-pace`](https://github.com/Astro-Han/claude-pace) &nbsp; by &nbsp; [Astro-Han](https://github.com/Astro-Han)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;MIT  
+A lightweight Bash + jq statusline for Claude Code that displays rate limit pace delta (burn rate vs. time remaining), 5h/7d usage percentage, context window usage, git branch and diff stats. Compares current consumption rate against time remaining in each rate limit window to indicate whether quota is being used faster or slower than the window allows. Single file with no external dependencies beyond jq.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for claude-pace](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=claude-pace&username=Astro-Han&all_stats=true&stats_only=true)
 
 </details>
 <br>
@@ -2189,6 +2255,17 @@ Structures AI-assisted EigenLayer AVS development workflow with consistent namin
 <summary>📊 GitHub Stats</summary>
 
 ![GitHub Stats for avs-vibe-developer-guide](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=avs-vibe-developer-guide&username=Layr-Labs&all_stats=true&stats_only=true)
+
+</details>
+<br>
+
+[`Comm`](https://github.com/CommE2E/comm/blob/master/AGENTS.md) &nbsp; by &nbsp; [CommE2E](https://github.com/CommE2E)  &nbsp;&nbsp;⚖️&nbsp;&nbsp;BSD-3-Clause  
+Serves as a development reference for E2E-encrypted messaging applications with code organization architecture, security implementation details, and testing procedures.
+
+<details>
+<summary>📊 GitHub Stats</summary>
+
+![GitHub Stats for comm](https://github-readme-stats-fork-orpin.vercel.app/api/pin/?repo=comm&username=CommE2E&all_stats=true&stats_only=true)
 
 </details>
 <br>

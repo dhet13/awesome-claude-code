@@ -1,108 +1,157 @@
 #!/usr/bin/env python3
-"""
-Badge Issue Notification (GitHub Actions only).
+"""Open a one-time "featured in Awesome Claude Code" welcome issue on a resource's repo.
 
-Creates a single notification issue in a specified GitHub repository
-when a resource PR is merged. This script is designed for automated
-use in GitHub Actions and is not intended for manual execution.
+Two entry points, both single-repo (no CSV/ID coupling):
+  * the notify-on-merge workflow, when an approved resource PR (opened by
+    github-actions[bot]) merges to main — the repo is read from the PR body's
+    `- **Link**:` field (the create_resource_pr format); and
+  * a manual workflow_dispatch with an OWNER/REPO (or URL) input.
+
+Needs a *classic* PAT with `public_repo` scope in AWESOME_CC_PAT_PUBLIC_REPO (opening
+issues on external repos needs a user token; a fine-grained PAT / GitHub App token is
+limited to repos you own / where the app is installed). A dedicated bot account is
+recommended. Uses only `requests`. Deliberately NOT idempotent: the pipeline adds once
+so it notifies once; for manual runs it's on you to check a welcome issue doesn't
+already exist (a rare case, and search API calls are rate-limited).
+
+Usage:
+  python scripts/badges/badge_notification.py --repo owner/name [--name "Name"]
+  python scripts/badges/badge_notification.py --repo https://github.com/owner/name
+  python scripts/badges/badge_notification.py --from-pr-body        # reads PR_BODY env
+  # add --dry-run to print without calling the API (no token needed)
 """
 
+from __future__ import annotations
+
+import argparse
 import os
+import re
 import sys
-from pathlib import Path
 
-from scripts.utils.repo_root import find_repo_root
+import requests
 
-# Try to load .env file if it exists
-try:
-    from dotenv import load_dotenv  # type: ignore[import]
+LIST_URL = "https://github.com/hesreallyhim/awesome-claude-code"
+ISSUE_TITLE = "🎉 Your project has been featured in Awesome Claude Code!"
+LABEL = "awesome-claude-code"
+API = "https://api.github.com"
 
-    load_dotenv()
-except ImportError:
-    pass
-
-
-REPO_ROOT = find_repo_root(Path(__file__))
-sys.path.insert(0, str(REPO_ROOT))
-
-from scripts.badges.badge_notification_core import BadgeNotificationCore  # noqa: E402
+URL_RE = re.compile(
+    r"^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?/?$"
+)
+SLUG_RE = re.compile(r"^([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)$")
 
 
-def main():
-    """Main execution for automated notification via GitHub Actions."""
+def parse_repo(target: str) -> tuple[str, str] | None:
+    """Return (owner, repo) from a github.com URL or an `owner/name` slug, else None."""
+    t = (target or "").strip()
+    m = URL_RE.match(t) or SLUG_RE.match(t)
+    return (m.group(1), m.group(2)) if m else None
 
-    # Get inputs from environment variables (set by GitHub Actions)
-    repo_url = os.environ.get("REPOSITORY_URL", "").strip()
-    resource_name = os.environ.get("RESOURCE_NAME", "").strip() or None
-    description = os.environ.get("DESCRIPTION", "").strip() or None
-    # Validate required inputs
-    if not repo_url:
-        print("Error: REPOSITORY_URL environment variable is required")
-        sys.exit(1)
 
-    # Get GitHub token
-    github_token = os.environ.get("AWESOME_CC_PAT_PUBLIC_REPO")
-    if not github_token:
-        print("Error: AWESOME_CC_PAT_PUBLIC_REPO environment variable is required")
-        print("This token needs 'public_repo' scope to create issues in external repositories")
-        sys.exit(1)
+def extract_pr_target(pr_body: str) -> tuple[str, str]:
+    """Pull (link, display_name) from an approved-resource PR body (create_resource_pr format)."""
+    body = pr_body or ""
+    link = re.search(r"\*\*Link\*\*:\s*(\S+)", body)
+    name = re.search(r"\*\*Display Name\*\*:\s*(.+)", body)
+    return (
+        link.group(1).strip() if link else "",
+        name.group(1).strip() if name else "",
+    )
 
-    # Log the operation
-    print(f"Sending notification to: {repo_url}")
-    if resource_name:
-        print(f"Resource name: {resource_name}")
-    if description:
-        print(f"Description: {description[:100]}...")
 
-    try:
-        # Initialize the core notification system
-        notifier = BadgeNotificationCore(github_token)
+def issue_body(name: str) -> str:
+    return f"""Hello! 👋
 
-        # Send the notification using the core module
-        result = notifier.create_notification_issue(
-            repo_url=repo_url,
-            resource_name=resource_name,
-            description=description,
+**{name}** has been featured in the [Awesome Claude Code]({LIST_URL}) list — a curated
+collection of the best tools, skills, commands, and resources for Claude Code. Thanks for
+contributing to the ecosystem!
+
+If you'd like to show it off, feel free to add a badge to your README:
+
+```markdown
+[![Mentioned in Awesome Claude Code](https://awesome.re/mentioned-badge.svg)]({LIST_URL})
+```
+[![Mentioned in Awesome Claude Code](https://awesome.re/mentioned-badge.svg)]({LIST_URL})
+
+No action is required — feel free to close this issue any time. 🙏
+
+---
+*One-time notification, sent because your project was added to Awesome Claude Code.*"""
+
+
+def notify(session: requests.Session, target: str, name: str, dry_run: bool) -> str:
+    owner_repo = parse_repo(target)
+    if not owner_repo:
+        return f"skip (not a github repo): {target!r}"
+    owner, repo = owner_repo
+    name = name or repo
+    if "anthropic" in owner.lower():
+        return f"skip (Anthropic): {owner}/{repo}"
+    if dry_run:
+        return f"[dry-run] would open issue on {owner}/{repo} for {name!r}"
+    r = session.post(
+        f"{API}/repos/{owner}/{repo}/issues",
+        json={"title": ISSUE_TITLE, "body": issue_body(name), "labels": [LABEL]},
+        timeout=30,
+    )
+    # Labels can 403/422 if the label doesn't exist or we lack label perms — retry plain.
+    if r.status_code in (403, 422):
+        r = session.post(
+            f"{API}/repos/{owner}/{repo}/issues",
+            json={"title": ISSUE_TITLE, "body": issue_body(name)},
+            timeout=30,
+        )
+    if r.status_code == 201:
+        return f"✅ notified {owner}/{repo}: {r.json()['html_url']}"
+    return f"⚠️ could not notify {owner}/{repo} (HTTP {r.status_code}: {r.text[:120]})"
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(
+        description="Send an Awesome Claude Code welcome issue."
+    )
+    p.add_argument("--repo", help="owner/name or a github.com URL.")
+    p.add_argument(
+        "--from-pr-body", action="store_true", help="Read PR_BODY env; extract Link."
+    )
+    p.add_argument("--name", default="", help="Display name (defaults to repo name).")
+    p.add_argument(
+        "--dry-run", action="store_true", help="Print the action; no API calls."
+    )
+    args = p.parse_args(argv)
+
+    if args.from_pr_body:
+        target, name = extract_pr_target(os.environ.get("PR_BODY", ""))
+        name = args.name or name
+    elif args.repo:
+        target, name = args.repo, args.name
+    else:
+        p.error("provide --repo or --from-pr-body")
+
+    if not parse_repo(target):
+        print(f"No GitHub repo resolved (target={target!r}); nothing to do.")
+        return 0
+
+    session = requests.Session()
+    if not args.dry_run:
+        token = os.environ.get("AWESOME_CC_PAT_PUBLIC_REPO")
+        if not token:
+            print(
+                "ERROR: AWESOME_CC_PAT_PUBLIC_REPO is required (PAT with public issues:write).",
+                file=sys.stderr,
+            )
+            return 1
+        session.headers.update(
+            {
+                "Authorization": f"Bearer {token}",
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2026-03-10",
+            }
         )
 
-        # Handle the result
-        if result["success"]:
-            print(f"✅ Success! Issue created: {result['issue_url']}")
-            sys.exit(0)
-        else:
-            print(f"❌ Failed: {result['message']}")
-
-            # Provide helpful guidance based on error
-            if "Security validation failed" in result["message"]:
-                print("\n🛡️ SECURITY: Dangerous content detected in input")
-                print("   The operation was aborted for security reasons.")
-                print("   Check the resource name and description for:")
-                print("   - HTML tags or JavaScript")
-                print("   - Protocol handlers (javascript:, data:, etc.)")
-                print("   - Event handlers (onclick=, onerror=, etc.)")
-            elif "Invalid or dangerous" in result["message"]:
-                print("\n💡 Tip: Ensure the URL is a valid GitHub repository URL")
-                print("   Format: https://github.com/owner/repository")
-            elif "Rate limit" in result["message"]:
-                print("\n💡 Tip: GitHub API rate limit reached. Please wait and try again.")
-            elif "Permission denied" in result["message"]:
-                print("\n💡 Tip: Ensure your PAT has 'public_repo' scope")
-            elif "not found or private" in result["message"]:
-                print("\n💡 Tip: The repository may be private or deleted")
-            elif "issues disabled" in result["message"]:
-                print("\n💡 Tip: The repository has issues disabled in settings")
-
-            sys.exit(1)
-
-    except ValueError as e:
-        # Handle initialization errors (e.g., missing token)
-        print(f"❌ Error: {e}")
-        sys.exit(1)
-    except Exception as e:
-        # Handle unexpected errors
-        print(f"❌ Unexpected error: {e}")
-        sys.exit(1)
+    print(notify(session, target, name, args.dry_run))
+    return 0  # never fail the merge over a notification
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
